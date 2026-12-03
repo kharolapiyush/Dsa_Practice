@@ -10,6 +10,7 @@ My Practicse Questions
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0027-remove-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kharolapiyush/Dsa_Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Dynamic Programming
 |  |
@@ -23,4 +24,8 @@ My Practicse Questions
 |  |
 | ------- |
 | [0065-valid-number](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0065-valid-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0027-remove-element](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0027-remove-element) |
 <!---LeetCode Topics End-->
