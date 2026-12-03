@@ -10,6 +10,7 @@ My Practicse Questions
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0027-remove-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kharolapiyush/Dsa_Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Dynamic Programming
@@ -29,4 +30,8 @@ My Practicse Questions
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0027-remove-element) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
