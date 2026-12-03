@@ -23,6 +23,7 @@ My Practicse Questions
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0065-valid-number) |
 ## Two Pointers
 |  |
