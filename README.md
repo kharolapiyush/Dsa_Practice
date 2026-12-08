@@ -12,6 +12,7 @@ My Practicse Questions
 | ------- |
 | [0001-two-sum](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0027-remove-element) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kharolapiyush/Dsa_Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Dynamic Programming
 |  |
@@ -34,4 +35,20 @@ My Practicse Questions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0001-two-sum) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
