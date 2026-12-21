@@ -46,6 +46,7 @@ My Practicse Questions
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0112-path-sum](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0112-path-sum) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -55,14 +56,17 @@ My Practicse Questions
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0112-path-sum](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0112-path-sum) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0112-path-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0112-path-sum) |
 ## Backtracking
 |  |
 | ------- |
