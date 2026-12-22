@@ -6,6 +6,7 @@ My Practicse Questions
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0013-roman-to-integer) |
 | [2235-add-two-integers](https://github.com/kharolapiyush/Dsa_Practice/tree/master/2235-add-two-integers) |
 ## Array
 |  |
@@ -27,6 +28,7 @@ My Practicse Questions
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0065-valid-number) |
 | [1844-replace-all-digits-with-characters](https://github.com/kharolapiyush/Dsa_Practice/tree/master/1844-replace-all-digits-with-characters) |
@@ -39,6 +41,7 @@ My Practicse Questions
 | ------- |
 | [0001-two-sum](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0013-roman-to-integer) |
 ## Divide and Conquer
 |  |
 | ------- |
