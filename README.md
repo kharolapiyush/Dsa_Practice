@@ -26,6 +26,7 @@ My Practicse Questions
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0058-length-of-last-word](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0065-valid-number) |
 | [1844-replace-all-digits-with-characters](https://github.com/kharolapiyush/Dsa_Practice/tree/master/1844-replace-all-digits-with-characters) |
@@ -37,6 +38,7 @@ My Practicse Questions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -71,4 +73,8 @@ My Practicse Questions
 |  |
 | ------- |
 | [0046-permutations](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0046-permutations) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
