@@ -15,6 +15,7 @@ My Practicse Questions
 | [0027-remove-element](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0027-remove-element) |
 | [0046-permutations](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0046-permutations) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kharolapiyush/Dsa_Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kharolapiyush/Dsa_Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Dynamic Programming
 |  |
@@ -80,4 +81,9 @@ My Practicse Questions
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kharolapiyush/Dsa_Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Prefix Sum
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kharolapiyush/Dsa_Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
