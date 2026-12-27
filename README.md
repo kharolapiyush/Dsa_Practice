@@ -20,6 +20,7 @@ My Practicse Questions
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0005-longest-palindromic-substring) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kharolapiyush/Dsa_Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Greedy
 |  |
@@ -29,6 +30,7 @@ My Practicse Questions
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0065-valid-number) |
@@ -36,6 +38,7 @@ My Practicse Questions
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0005-longest-palindromic-substring) |
 | [0027-remove-element](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0027-remove-element) |
 ## Hash Table
 |  |
@@ -86,4 +89,8 @@ My Practicse Questions
 |  |
 | ------- |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kharolapiyush/Dsa_Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
