@@ -8,6 +8,7 @@ My Practicse Questions
 | ------- |
 | [0013-roman-to-integer](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0013-roman-to-integer) |
 | [2235-add-two-integers](https://github.com/kharolapiyush/Dsa_Practice/tree/master/2235-add-two-integers) |
+| [3894-traffic-signal-color](https://github.com/kharolapiyush/Dsa_Practice/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -35,6 +36,7 @@ My Practicse Questions
 | [0058-length-of-last-word](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0065-valid-number) |
 | [1844-replace-all-digits-with-characters](https://github.com/kharolapiyush/Dsa_Practice/tree/master/1844-replace-all-digits-with-characters) |
+| [3894-traffic-signal-color](https://github.com/kharolapiyush/Dsa_Practice/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -93,4 +95,8 @@ My Practicse Questions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0005-longest-palindromic-substring) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/kharolapiyush/Dsa_Practice/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
