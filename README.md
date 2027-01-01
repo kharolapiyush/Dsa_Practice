@@ -17,6 +17,7 @@ My Practicse Questions
 | [0046-permutations](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0229-majority-element-ii](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0229-majority-element-ii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kharolapiyush/Dsa_Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kharolapiyush/Dsa_Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Dynamic Programming
@@ -50,6 +51,7 @@ My Practicse Questions
 | [0001-two-sum](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0013-roman-to-integer) |
+| [0229-majority-element-ii](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0229-majority-element-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -102,4 +104,16 @@ My Practicse Questions
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/kharolapiyush/Dsa_Practice/tree/master/3894-traffic-signal-color) |
+## Sorting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0229-majority-element-ii) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
