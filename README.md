@@ -17,6 +17,7 @@ My Practicse Questions
 | [0046-permutations](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0152-maximum-product-subarray](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0229-majority-element-ii) |
 | [0918-maximum-sum-circular-subarray](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kharolapiyush/Dsa_Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -26,6 +27,7 @@ My Practicse Questions
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0152-maximum-product-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kharolapiyush/Dsa_Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Greedy
