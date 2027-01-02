@@ -16,6 +16,7 @@ My Practicse Questions
 | [0027-remove-element](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0027-remove-element) |
 | [0046-permutations](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0152-maximum-product-subarray](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0229-majority-element-ii) |
@@ -49,6 +50,7 @@ My Practicse Questions
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0005-longest-palindromic-substring) |
 | [0027-remove-element](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0075-sort-colors) |
 ## Hash Table
 |  |
 | ------- |
@@ -112,6 +114,7 @@ My Practicse Questions
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0075-sort-colors) |
 | [0229-majority-element-ii](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
@@ -129,4 +132,12 @@ My Practicse Questions
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0918-maximum-sum-circular-subarray) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kharolapiyush/Dsa_Practice/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
